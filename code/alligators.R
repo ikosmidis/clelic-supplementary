@@ -1,4 +1,4 @@
-base_path <- "~/Repositories/clelic-supplementary/"
+base_path <- "."
 fig_path <- file.path(base_path, "figures")
 tab_path <- file.path(base_path, "tables")
 fig_file <- file.path(fig_path, "alli.pdf")

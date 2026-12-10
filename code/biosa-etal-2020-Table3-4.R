@@ -4,12 +4,14 @@
 library("brglm2")
 library("detectseparation")
 
-base_path <- "~/Repositories/clelic-supplementary/"
+base_path <- "."
 data_file <- file.path(base_path, "data/Alcohol.txt")
 
 ## Using the fork of
 ## https://github.com/DianaGiurghita/Forensic-Classification
-download.file("https://raw.githubusercontent.com/ikosmidis/Forensic-Classification/master/ForensicApp/Alcohol.txt", data_file)
+if (!file.exists(data_file)) {
+    download.file("https://raw.githubusercontent.com/ikosmidis/Forensic-Classification/master/ForensicApp/Alcohol.txt", data_file)
+}
 
 alcohol <- read.table(data_file, header = TRUE)
 

@@ -1,6 +1,6 @@
 # Supplementary material for “Classifying maximum likelihood estimates of linear combinations in binomial and Poisson regression”
 [Ioannis Kosmidis](https://www.ikosmidis.com)
-December 9, 2026
+December 10, 2026
 
 # Directory structure
 
@@ -12,6 +12,11 @@ numerical experiments in the manuscript
 
 Running those scripts populates the directories `figures/` and `tables/`
 with the figures and tables reported in the main text.
+
+The directory `data/` has the data that have been used to for Table 3 of
+[DOI:10.3389/fchem.2020.00738](https://doi.org/10.3389/fchem.2020.00738).
+The data has been downloaded from
+\[https://github.com/DianaGiurghita/Forensic-Classification\].
 
 # R version and contributed packages
 

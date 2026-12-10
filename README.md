@@ -13,7 +13,7 @@ numerical experiments in the manuscript
 Running those scripts populates the directories `figures/` and `tables/`
 with the figures and tables reported in the main text.
 
-The directory `data/` has the data that have been used for the estimates
+The directory `data/` has the data that has been used for the estimates
 in Table 3 of
 [DOI:10.3389/fchem.2020.00738](https://doi.org/10.3389/fchem.2020.00738).
 The data has been downloaded from the repository
@@ -78,19 +78,21 @@ The `focuson` R package is available
 [here](https://github.com/ikosmidis/focuson).
 
 The `detectseparation` R package is available
-[here](https://github.com/ikosmidis/detectseparation). Please install
-the development version by doing
+[here](https://github.com/ikosmidis/detectseparation).
+
+You can install them by doing
 
 ``` r
-## install.packages("devtools")
-devtools::install_github("ikosmidis/detectseparation", ref = "develop")
+## install.packages("remotes")
+remotes::install_github("ikosmidis/focuson", ref = "6487544")
+remotes::install_github("ikosmidis/detectseparation", ref = "6cc743e")
 ```
 
 # Reproducing the results
 
 ## Path
 
-All scripts specify the path to the supplementary material path as
+All scripts specify the path to the supplementary material directory as
 `base_path`. This is currently set to `.` assuming that the working
 directory in R is set to the current `git` repository. If this is not
 the case for your setup, you should set `base_path` appropriately.
@@ -101,11 +103,11 @@ The following table lists the R scripts that need to be executed in
 order to reproduce the results. The table also lists the outputs from
 each script, and their label in the main text.
 
-<table style="width:100%;">
+<table>
 <colgroup>
-<col style="width: 61%" />
-<col style="width: 29%" />
-<col style="width: 9%" />
+<col style="width: 57%" />
+<col style="width: 27%" />
+<col style="width: 14%" />
 </colgroup>
 <thead>
 <tr>
@@ -139,7 +141,7 @@ each script, and their label in the main text.
 <td><a
 href="code/biosa-etal-2020-Table3-4.R">biosa-etal-2020-Table3-4.R</a></td>
 <td></td>
-<td></td>
+<td>Console output</td>
 </tr>
 </tbody>
 </table>

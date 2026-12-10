@@ -43,7 +43,7 @@ numerical experiments in the manuscript
 Running those scripts populates the directories `figures/` and
 `tables/` with the figures and tables reported in the main text.
 
-The directory `data/` has the data that have been used for the estimates in Table 3 of [DOI:10.3389/fchem.2020.00738](https://doi.org/10.3389/fchem.2020.00738). The data has been downloaded from the repository [DianaGiurghita/Forensic-Classification](https://github.com/DianaGiurghita/Forensic-Classification).
+The directory `data/` has the data that has been used for the estimates in Table 3 of [DOI:10.3389/fchem.2020.00738](https://doi.org/10.3389/fchem.2020.00738). The data has been downloaded from the repository [DianaGiurghita/Forensic-Classification](https://github.com/DianaGiurghita/Forensic-Classification).
 
 The Supplementary Material document is at [`clelic-supplementary.pdf`](clelic-supplementary.pdf).
 
@@ -58,22 +58,25 @@ tt(R_pkgs_v)
 
 The `focuson` R package is available [here](https://github.com/ikosmidis/focuson).
 
-The `detectseparation` R package is available [here](https://github.com/ikosmidis/detectseparation). Please install the development version by doing
+The `detectseparation` R package is available [here](https://github.com/ikosmidis/detectseparation). 
 
+
+You can install them by doing
 ```{r}
 #| eval: false
-## install.packages("devtools")
-devtools::install_github("ikosmidis/detectseparation", ref = "develop")
+## install.packages("remotes")
+remotes::install_github("ikosmidis/focuson", ref = "6487544")
+remotes::install_github("ikosmidis/detectseparation", ref = "6cc743e")
 ```
 
 # Reproducing the results
 
 ## Path
 
-All scripts specify the path to the supplementary material path as
-`base_path`. This is currently set to `.` assuming that the working
-directory in R is set to the current `git` repository. If this is not the
-case for your setup, you should set `base_path` appropriately.
+All scripts specify the path to the supplementary material directory
+as `base_path`. This is currently set to `.` assuming that the working
+directory in R is set to the current `git` repository. If this is not
+the case for your setup, you should set `base_path` appropriately.
 
 ## Details
 
@@ -82,13 +85,15 @@ order to reproduce the results. The table also lists the outputs from
 each script, and their label in the main text. 
 
 
-| Script                                                        | Output                       | Type     |
-|---------------------------------------------------------------|------------------------------|----------|
-| [endometrial.R](code/endometrial.R)                           | [endo.pdf](figures/endo.pdf) | Figure 1 |
-|                                                               | [endo.tex](tables/endo.tex)  | Table 1  |
-| [alligators.R](code/alligators.R)                             | [alli.pdf](figures/alli.pdf) | Figure 2 |
-|                                                               | [alli.tex](tables/alli.tex)  | Table 2  |
-| [biosa-etal-2020-Table3-4.R](code/biosa-etal-2020-Table3-4.R) |                              |          |
+| Script                                                        | Output                       | Type           |
+|---------------------------------------------------------------|------------------------------|----------------|
+| [endometrial.R](code/endometrial.R)                           | [endo.pdf](figures/endo.pdf) | Figure 1       |
+|                                                               | [endo.tex](tables/endo.tex)  | Table 1        |
+| [alligators.R](code/alligators.R)                             | [alli.pdf](figures/alli.pdf) | Figure 2       |
+|                                                               | [alli.tex](tables/alli.tex)  | Table 2        |
+| [biosa-etal-2020-Table3-4.R](code/biosa-etal-2020-Table3-4.R) |                              | Console output |
+
+
 
 
 

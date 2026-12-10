@@ -78,7 +78,13 @@ The `focuson` R package is available
 [here](https://github.com/ikosmidis/focuson).
 
 The `detectseparation` R package is available
-[here](https://github.com/ikosmidis/detectseparation).
+[here](https://github.com/ikosmidis/detectseparation). Please install
+the development version by doing
+
+``` r
+## install.packages("devtools")
+devtools::install_github("ikosmidis/detectseparation", ref = "develop")
+```
 
 # Reproducing the results
 

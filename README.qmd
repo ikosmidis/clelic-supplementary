@@ -1,0 +1,96 @@
+---
+title: 'Supplementary material for "Classifying maximum likelihood estimates of linear combinations in binomial and Poisson regression"'
+
+author:
+  - name: "[Ioannis Kosmidis](https://www.ikosmidis.com)"
+    email: ioannis.kosmidis@warwick.ac.uk
+    affiliation: University of Warwick
+    url: https://www.ikosmidis.com
+date: last-modified
+date-format: long
+format: md
+---
+
+
+# Directory structure
+
+```{r}
+#| echo: false
+#| message: false
+library("tinytable")
+R_pkgs <- data.frame(Package = sort(c("focuson",
+                                      "detectseparation",
+                                      "enrichwith", 
+                                      "brglm2", 
+                                      "dplyr",
+                                      "ggplot2",
+                                      "tinytable",
+                                      "patchwork")))
+for (pkg in R_pkgs$Package)
+    library(pkg, character.only = TRUE)
+s_info <- sessionInfo()
+R_v <- s_info$R.version$version.string
+R_pkgs_v <- R_pkgs |> transform(Version = sapply(R_pkgs$Package, function(pkg)
+                                    s_info$otherPkgs[[pkg]]$Version))
+rownames(R_pkgs_v) <- NULL
+```
+
+The directory `code/` contains the R scripts that reproduce all the
+numerical experiments in the manuscript
+
+> Kosmidis I (2026). Classifying maximum likelihood estimates of linear combinations in binomial and Poisson regression.
+
+Running those scripts populates the directories `figures/` and
+`tables/` with the figures and tables reported in the main text.
+
+# R version and contributed packages
+
+All results are reproducible using `{r} R_v` and the contributed
+packages
+```{r}
+#| echo: false
+tt(R_pkgs_v)
+```
+
+The `focuson` R package is available [here](https://github.com/ikosmidis/focuson).
+
+The `detectseparation` R package is available [here](https://github.com/ikosmidis/detectseparation).
+
+# Reproducing the results
+
+## Path
+
+All scripts specify the path to the supplementary material path as
+`base_path`. This is currently set to `.` assuming that the working
+directory in R is set to the current `git` repository. If this is not the
+case for your setup, you should set `base_path` appropriately.
+
+## Details
+
+The following table lists the R scripts that need to be executed in
+order to reproduce the results. The table also lists the outputs from
+each script, and their label in the main text. 
+
+
+| Script                                                        | Output                       | Type     |
+|---------------------------------------------------------------|------------------------------|----------|
+| [endometrial.R](code/endometrial.R)                           | [endo.pdf](figures/endo.pdf) | Figure 1 |
+|                                                               | [endo.tex](tables/endo.tex)  | Table 1  |
+| [alligators.R](code/alligators.R)                             | [alli.pdf](figures/alli.pdf) | Figure 2 |
+|                                                               | [alli.tex](tables/alli.tex)  | Table 2  |
+| [biosa-etal-2020-Table3-4.R](code/biosa-etal-2020-Table3-4.R) |                              |          |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

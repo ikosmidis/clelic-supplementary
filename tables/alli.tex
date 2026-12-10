@@ -1,0 +1,22 @@
+\begin{table}[t!]
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Maximum likelihood estimates of the parameters of the baseline-category logit model in Example~\ref{ex:alli}. Blank entries indicate indeterminacy. The reference response category is Fish. Each row reports coefficient estimates for the log odds of the indicated category relative to Fish. 1 corresponds to intercepts; S encodes size (1 for greater than $2.3$ meters long, 0 otherwise); G encodes gender (1 for female, 0 for male); Ok, Tr, and Ge are dummy variables for lakes Oklawaha, Trafford, and George, respectively (using Hancock as the reference lake), and G:Ok, G:Tr, and G:Ge represent the corresponding interactions with G.},
+label={tab:alli},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+hline{2}={1-10}{solid, black, 0.05em},
+hline{1}={1-10}{solid, black, 0.08em},
+hline{6}={1-10}{solid, black, 0.08em},
+column{1}={}{halign=l},
+column{2-10}={}{halign=r},
+cells={font=\small},
+}                     %% tabularray inner close
+& 1 & S & G & Ok & Tr & Ge & G:Ok & G:Tr & G:Ge \\
+Invertebrate & $-2.09$ & $-1.52$ & $0.44$ & $2.80$ & $3.22$ & $1.61$ & $0.20$ & $-0.59$ & $0.50$ \\
+Reptile & $\to -\infty$ & $0.19$ & $\to +\infty$ & $\to +\infty$ & $\to +\infty$ &  & $\to -\infty$ & $\to -\infty$ &  \\
+Bird & $-2.98$ & $1.19$ & $0.99$ & $\to -\infty$ & $0.64$ & $0.40$ & $\to +\infty$ & $0.47$ & $\to -\infty$ \\
+Other & $-0.47$ & $0.05$ & $-0.70$ & $-2.29$ & $-0.18$ & $-1.25$ & $3.04$ & $2.03$ & $0.68$ \\
+\end{talltblr}
+\end{table}

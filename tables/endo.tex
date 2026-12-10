@@ -1,0 +1,38 @@
+\begin{table}[t!]
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Numerical estimates and estimated standard errors (in parentheses), as reported by the \texttt{glm()} R function, the classification of the estimates according to Theorem~\ref{thm:lps}, and the actual maximum likelihood estimates (ML estimate) of the parameters of the model in Example~\ref{ex:endo}. In the final column, blank point estimates indicate indeterminacy, and standard errors are reported only for finite estimates.},
+label={tab:endo},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]},
+hline{2}={1-4}{solid, black, 0.05em},
+hline{4}={1-4}{solid, black, 0.05em},
+hline{6}={1-4}{solid, black, 0.05em},
+hline{8}={1-4}{solid, black, 0.05em},
+hline{10}={1-4}{solid, black, 0.05em},
+hline{1}={1-4}{solid, black, 0.08em},
+hline{12}={1-4}{solid, black, 0.08em},
+column{2}={si={table-format=-4.2,table-align-text-after=false,input-symbols={-,\*+()}},},
+cell{1}{2}={guard,halign=c,},
+column{4}={si={table-format=-1.2,table-align-text-after=false,input-symbols={-,\*+()}},},
+cell{1}{4}={guard,halign=c,},
+cell{1,3,5,7,9,11}{1}={}{halign=l},
+cell{1,3,5,7,9,11}{3}={}{halign=l},
+cell{2,4,6,8,10}{1}={r=2}{halign=l, valign=h},
+cell{2,4,6,8,10}{3}={r=2}{halign=l, valign=h},
+cells={font=\small},
+}                     %% tabularray inner close
+Parameter & glm() & Classification & ML estimate \\
+$\beta_{\rm NV}$ & -3.28 & negative infinity & {$\to -\infty$} \\
+$\beta_{\rm NV}$ & (2447.14) & negative infinity &  \\
+$\beta_{\rm PI}$ & -0.02 & indeterminate &  \\
+$\beta_{\rm PI}$ & (110.67) & indeterminate &  \\
+$\beta_{\rm EH}$ & -2.57 & finite & -2.57 \\
+$\beta_{\rm EH}$ & (0.68) & finite & (0.68) \\
+$\beta_{\rm NV:PI}$ & -0.03 & indeterminate &  \\
+$\beta_{\rm NV:PI}$ & (110.67) & indeterminate &  \\
+$\beta_{\rm PI} + \beta_{\rm NV:PI}$ & -0.05 & finite & -0.05 \\
+$\beta_{\rm PI} + \beta_{\rm NV:PI}$ & (0.03) & finite & (0.03) \\
+\end{talltblr}
+\end{table}

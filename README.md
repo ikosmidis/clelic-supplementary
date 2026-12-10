@@ -15,8 +15,8 @@ with the figures and tables reported in the main text.
 
 The directory `data/` has the data that have been used to for Table 3 of
 [DOI:10.3389/fchem.2020.00738](https://doi.org/10.3389/fchem.2020.00738).
-The data has been downloaded from
-\[https://github.com/DianaGiurghita/Forensic-Classification\].
+The data has been downloaded from the repository
+[DianaGiurghita/Forensic-Classification](https://github.com/DianaGiurghita/Forensic-Classification).
 
 # R version and contributed packages
 

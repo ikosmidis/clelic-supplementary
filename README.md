@@ -19,6 +19,9 @@ in Table 3 of
 The data has been downloaded from the repository
 [DianaGiurghita/Forensic-Classification](https://github.com/DianaGiurghita/Forensic-Classification).
 
+The Supplementary Material document is at
+[`clelic-supplementary.pdf`](clelic-supplementary.pdf).
+
 # R version and contributed packages
 
 All results are reproducible using R version 4.6.1 (2026-06-24) and the

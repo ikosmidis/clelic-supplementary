@@ -45,6 +45,7 @@ Running those scripts populates the directories `figures/` and
 
 The directory `data/` has the data that have been used for the estimates in Table 3 of [DOI:10.3389/fchem.2020.00738](https://doi.org/10.3389/fchem.2020.00738). The data has been downloaded from the repository [DianaGiurghita/Forensic-Classification](https://github.com/DianaGiurghita/Forensic-Classification).
 
+The Supplementary Material document is at [`clelic-supplementary.pdf`](clelic-supplementary.pdf).
 
 # R version and contributed packages
 

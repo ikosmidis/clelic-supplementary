@@ -1,6 +1,6 @@
 # Supplementary material for “Classifying maximum likelihood estimates of linear combinations in binomial and Poisson regression”
 [Ioannis Kosmidis](https://www.ikosmidis.com)
-December 10, 2026
+December 11, 2026
 
 # Directory structure
 
@@ -9,6 +9,7 @@ numerical experiments in the manuscript
 
 > Kosmidis I (2026). Classifying maximum likelihood estimates of linear
 > combinations in binomial and Poisson regression.
+> https://arxiv.org/abs/2612.17104
 
 Running those scripts populates the directories `figures/` and `tables/`
 with the figures and tables reported in the main text.

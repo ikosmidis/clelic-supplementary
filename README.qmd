@@ -38,7 +38,7 @@ rownames(R_pkgs_v) <- NULL
 The directory `code/` contains the R scripts that reproduce all the
 numerical experiments in the manuscript
 
-> Kosmidis I (2026). Classifying maximum likelihood estimates of linear combinations in binomial and Poisson regression.
+> Kosmidis I (2026). Classifying maximum likelihood estimates of linear combinations in binomial and Poisson regression. https://arxiv.org/abs/2612.17104
 
 Running those scripts populates the directories `figures/` and
 `tables/` with the figures and tables reported in the main text.
